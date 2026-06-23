@@ -7,6 +7,7 @@ The project is structured as a series of progressively challenging exercises, ea
 ---
 
 ## 📁 Project Structure
+```
 http-haven/
 ├── cheatsheet.md # Quick reference for HTTP concepts & Go net/http
 ├── exercise.md # Instructions and goals for exercises
@@ -20,7 +21,7 @@ http-haven/
 ├── main.go # Entry point / runner (if applicable)
 ├── go.mod # Go module definition
 └── test_endpoints.sh # Script to test endpoints
-
+```
 
 🧩 Exercises Overview
 ### Exercise 1 – Basic Server
